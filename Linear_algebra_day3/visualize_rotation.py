@@ -26,9 +26,9 @@ print("Rotation vector: ", rotation)
 plt.figure(figsize=(6 ,6))
 
 plt.quiver(0, 0, point[0], point[1], color="green", angles="xy", scale_units="xy", scale=1, label="Original point")
-plt.scatter(point[0], point[1], marker="o")
+
 plt.quiver(0, 0, rotation[0], rotation[1], color="red", angles="xy", scale_units="xy", scale=1, label="Rotation points")
-plt.scatter(rotation[0], rotation[1] , marker="o")
+
 
 plt.xlim(-6, 6)
 plt.ylim(-6, 6)
